@@ -24,8 +24,8 @@ As part of my work with **Drakonex Technologies**, my interests include software
 
 - 🎓 **Education:** MCA — GITAM University
 - 🚀 **Organization:** Drakonex Technologies
-- 💻 **Technical Interests:** Software Engineering and Full-Stack Development
-- 🤖 **AI Interests:** Generative AI, Prompt Engineering and AI-Assisted Development
+- 💻 **Technical Interests:** Software Engineering and Full-Stack Development and DSA
+- 🤖 **AI Interests:** Generative AI, Prompt Engineering and AI-Assisted Development and Agentic AI
 - 🔐 **Security Interests:** SOC Analysis, SIEM and Network Security
 
 ## 🧑‍💼 Leadership & Professional Experience
